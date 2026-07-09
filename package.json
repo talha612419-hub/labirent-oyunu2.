@@ -1,0 +1,12 @@
+{
+  "name": "labirent-role-sunucusu",
+  "version": "4.2.0",
+  "private": true,
+  "main": "sunucu.js",
+  "scripts": {
+    "start": "node sunucu.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
